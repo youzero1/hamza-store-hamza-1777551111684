@@ -126,9 +126,12 @@ export default function CartPage() {
                   <span className="text-gray-900 font-bold text-lg">${orderTotal.toFixed(2)}</span>
                 </div>
               </div>
-              <button className="w-full mt-6 px-6 py-4 bg-primary-600 text-white rounded-xl font-semibold hover:bg-primary-700 transition-colors">
+              <Link
+                href="/checkout"
+                className="w-full mt-6 px-6 py-4 bg-primary-600 text-white rounded-xl font-semibold hover:bg-primary-700 transition-colors flex items-center justify-center"
+              >
                 Proceed to Checkout
-              </button>
+              </Link>
               <div className="mt-4 flex items-center justify-center gap-4 text-gray-400 text-xs">
                 <span>🔒 Secure Checkout</span>
                 <span>💳 All Cards Accepted</span>
