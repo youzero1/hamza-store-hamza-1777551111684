@@ -8,6 +8,8 @@ import { useRouter } from 'next/navigation';
 import { Lock, ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 
+console.log('[Stripe Client ENV] NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY:', process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY ? `${process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY.substring(0, 8)}...${process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY.substring(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY.length - 4)}` : 'NOT SET');
+
 const stripePromise = loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY!);
 
 function PaymentForm({ customerInfo, orderDetails }: {
